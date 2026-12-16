@@ -1,26 +1,26 @@
 class Subhop < Formula
   desc "Unified, crash-safe account switcher for Claude Code and Antigravity CLIs"
   homepage "https://github.com/atbe/subhop"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/atbe/subhop/releases/download/v0.10.0/subhop_v0.10.0_darwin_arm64.tar.gz"
-      sha256 "ab762f96e6882c24fb9f8b084e3cf19e48fdf2b4b425cb985d829789c9e730b9"
+      url "https://github.com/atbe/subhop/releases/download/v0.10.1/subhop_v0.10.1_darwin_arm64.tar.gz"
+      sha256 "c32a4fb33fbf79818ad9a8a3e392e53f0f74a5871ee4c448acafcade4aad60fd"
     else
-      url "https://github.com/atbe/subhop/releases/download/v0.10.0/subhop_v0.10.0_darwin_amd64.tar.gz"
-      sha256 "1db3a0a4f69240f7a0239aa26de747302b0fa64573d64b9612a060a35eb8e61f"
+      url "https://github.com/atbe/subhop/releases/download/v0.10.1/subhop_v0.10.1_darwin_amd64.tar.gz"
+      sha256 "3ff8907db99a2564ef0db74784d428141762b77374e48707f770fd3ec3578b67"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/atbe/subhop/releases/download/v0.10.0/subhop_v0.10.0_linux_arm64.tar.gz"
-      sha256 "a40d8527487448307a84d0008f2d03355c7db88edc1e95b2442a35ba0015e069"
+      url "https://github.com/atbe/subhop/releases/download/v0.10.1/subhop_v0.10.1_linux_arm64.tar.gz"
+      sha256 "345b62a31ed03d08d4bb284b3ea007771a0544e826ee591fb1d151cb43104c35"
     else
-      url "https://github.com/atbe/subhop/releases/download/v0.10.0/subhop_v0.10.0_linux_amd64.tar.gz"
-      sha256 "26d203227c4a87ab558b6d7316ebbebd600490c5da868969b1f58066bd3c21ff"
+      url "https://github.com/atbe/subhop/releases/download/v0.10.1/subhop_v0.10.1_linux_amd64.tar.gz"
+      sha256 "d7d4fe35463fbf0d81cff82314d4fb8b5e56c578a1f4b07f967b182d410e1ecb"
     end
   end
 
